@@ -4,7 +4,7 @@
 - supervisorctl (optional)
 - nginx (optional)
 
-2) Let <A> be the desired working directory, run the following:
+2) Let `<A>` be the desired working directory, run the following:
 
     $ go get -u github.com/asticode/go-astichat/...
     $ go build -o $GOPATH/src/github.com/asticode/go-astichat/server/server github.com/asticode/go-astichat/server
